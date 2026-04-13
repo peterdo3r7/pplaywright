@@ -1,0 +1,38 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "commonjs",
+        "lib": [
+            "ESNext",
+            "DOM"
+        ],
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "resolveJsonModule": true,
+        "outDir": "./dist",
+        "baseUrl": ".",
+        "paths": {
+            "@fixtures/*": [
+                "tests/fixtures/*"
+            ],
+            "@pages/*": [
+                "tests/pages/*"
+            ],
+            "@helpers/*": [
+                "tests/helpers/*"
+            ],
+            "@data/*": [
+                "tests/data/*"
+            ]
+        }
+    },
+    "include": [
+        "tests/**/*.ts",
+        "playwright.config.ts"
+    ],
+    "exclude": [
+        "node_modules",
+        "dist"
+    ]
+}
